@@ -1,0 +1,24 @@
+# IDE
+.idea/
+.vscode/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Model checkpoints
+*.pt
+*.pth
+*.safetensors
+
+# Experiments
+*.log
+
+# Environment variables
+.env
+
+# Operating system
+.DS_Store
+Thumbs.db
