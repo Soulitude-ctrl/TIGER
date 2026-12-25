@@ -1,10 +1,17 @@
 # TIGER
 
+[![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.16-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Transformers](https://img.shields.io/badge/Transformers-5.27-FFD21E?logo=huggingface&logoColor=black)](https://github.com/huggingface/transformers)
+[![Paper](https://img.shields.io/badge/arXiv-2305.05065-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2305.05065)
+
 An unofficial PyTorch implementation of [*Recommender Systems with Generative
 Retrieval*](https://arxiv.org/abs/2305.05065) on Amazon Beauty.
 
 **TIGER** predicts the next item by generating its **Semantic ID** one token at a time. This repository covers the full
 pipeline, from raw reviews and item metadata to ranked recommendations.
+
+The model weights are hosted in [TIGER-Beauty](https://huggingface.co/Soulitude/TIGER-Beauty).
 
 ## Model Architecture
 
