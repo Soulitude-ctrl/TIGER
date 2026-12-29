@@ -11,8 +11,6 @@ Retrieval*](https://arxiv.org/abs/2305.05065) on Amazon Beauty.
 **TIGER** predicts the next item by generating its **Semantic ID** one token at a time. This repository covers the full
 pipeline, from raw reviews and item metadata to ranked recommendations.
 
-The model weights are hosted in [TIGER-Beauty](https://huggingface.co/Soulitude/TIGER-Beauty).
-
 ## Model Architecture
 
 ![TIGER](./paper/architecture.png)
