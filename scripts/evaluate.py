@@ -89,8 +89,7 @@ def target_rank(ranking: list[str], target: str, max_k: int):
 def evaluate():
     if SPLIT not in ("validation", "test"):
         raise ValueError("SPLIT must be validation or test")
-    if not TOP_K or min(TOP_K) < 1:
-        raise ValueError("TOP_K must contain positive cutoffs")
+
     max_k = max(TOP_K)
     if NUM_BEAMS < max_k:
         raise ValueError("NUM_BEAMS must be at least the largest TOP_K cutoff")
